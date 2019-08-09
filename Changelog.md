@@ -1,3 +1,12 @@
+## v1.1.1
+**Changes**
+* The App layout has been refactored to use css grid instead of flexbox.
+
+**Fixes**
+* Meta tags for twitter is now correct.
+
+***
+
 ## v1.1.0
 
 **Added**
