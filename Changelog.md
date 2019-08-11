@@ -15,6 +15,7 @@
 **Fixes**
 * HeaderContainer refactor to use css grid.
 
+***
 
 ## v1.1.1
 **Changes**
