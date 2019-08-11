@@ -1,3 +1,21 @@
+## v1.1.2
+
+**Changes**
+* Restructured all code to minimize use of global css classes.
+* Replaced node-sass with sass (dart-sass).
+* Components that is used multiple times is now globally registered.
+* Removed submodule wiki from repository.
+
+**Added**
+* LCard component instead of global card css class.
+* LList component instead of global list css class.
+* CategoriesList and TodosList now has tools above list for adding new item. In feature release sorting will be possible.
+* Npm script for running stylelint.
+
+**Fixes**
+* HeaderContainer refactor to use css grid.
+
+
 ## v1.1.1
 **Changes**
 * The App layout has been refactored to use css grid instead of flexbox.
