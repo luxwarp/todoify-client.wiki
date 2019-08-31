@@ -1,3 +1,20 @@
+## v1.2.1
+
+**Changes**  
+All links that earlier was to luxwarp has been changed to codeiolo.
+
+**Developers**  
+Update of dependecies.
+
+## v1.2.0
+
+**Changes**  
+New url for todoify. from todoify.luxwarp.info to todoify.codeiolo.org. The old domain is still working and traffic gets redirected.
+
+**Developers**  
+Stylelint now uses Prettier.
+Global component LButton added and almost all buttons around app has been replaced.
+
 ## v1.1.2
 
 **Changes**
